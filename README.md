@@ -1,0 +1,1 @@
+### A Machine Learning based Stock Signal Prediction system that analyzes historical stock market data and predicts trading signals such as Buy, Sell, or Hold using data-driven techniques.
